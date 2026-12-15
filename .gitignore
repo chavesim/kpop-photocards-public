@@ -1,0 +1,7 @@
+.env
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.pem
+assets/
